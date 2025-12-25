@@ -8,6 +8,6 @@
     "build": "astro build"
   },
   "dependencies": {
-    "astro": "^5.10.2"
+    "astro": "^5.15.9"
   }
 }
